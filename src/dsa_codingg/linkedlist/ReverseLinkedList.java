@@ -14,19 +14,24 @@ public class ReverseLinkedList {
 		head = reverseList(head);
 		DeletionLinkedList.printLinkedList(head);
 	}
-	
-	public static Node reverseList(Node head) {
+
+	private static Node reverseList(Node head) {
+		// TODO Auto-generated method stub
 		Node temp = head;
+		
 		Node prev = null;
 		
 		while(temp != null) {
-			Node front = temp.next;
 			
+			// find next node & preserve
+			Node front = temp.next;
+			//mark current node to previous node;
 			temp.next = prev;
 			prev = temp;
 			temp = front;
 		}
-		
 		return prev;
 	}
+	
+	
 }
