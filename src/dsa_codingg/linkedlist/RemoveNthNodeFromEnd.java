@@ -18,12 +18,12 @@ public class RemoveNthNodeFromEnd {
 	}
 	
 	// Optimal approch
-	private static Node optimalRemoveNthNodeFromEnd(Node head, int index) {
+	private static Node optimalRemoveNthNodeFromEnd(Node head, int index) { //4
 		Node slow = head;
 		Node fast = head;
-		
+		//    s
 		// 10 20 30 40 50 60
-		
+		//                f
 		// move fast pointer till index;
 		while(index >= 1) {
 			fast = fast.next;
